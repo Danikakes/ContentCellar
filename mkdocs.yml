@@ -1,0 +1,95 @@
+# Documentation site for Content Cellar.
+site_name: Content Cellar
+site_description: Every line, voice clip, sound and picture your Godot game uses, in the language each player picked.
+site_url: https://contentcellar.danikakes.dev/
+copyright: >-
+  Copyright &copy; 2026 Danikakes. Content Cellar is released under the MIT Licence
+  (<a href="/reference/license/">Licence and trademarks</a>).
+  Godot is a trademark of the Godot Foundation. Content Cellar is not affiliated with or endorsed by the Godot Foundation.
+
+docs_dir: docs/wiki
+site_dir: build/site # keep build/ out of git and out of any release zip
+
+theme:
+  name: material
+  custom_dir: docs/overrides # adds "More plugins" to the header
+  logo: assets/logo.svg      # white, on the gradient header
+  favicon: assets/favicon.svg # lavender, so it shows on light and dark tabs
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.code.copy
+  palette:
+    # Dark by default. The toggle switches to light and remembers the choice.
+    - scheme: slate
+      primary: custom # lavender, in stylesheets/danikakes.css
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+
+# Share links for each release, with a preview card for Discord and other sites: /changelog/<version>/
+hooks:
+  - docs/hooks/changelog_share.py
+
+plugins:
+  - search
+  # Click a screenshot to see it large: zoom, and arrows or swipe through the page's images.
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      zoomable: true
+      draggable: true
+      auto_caption: true # the image's alt text
+
+extra_css:
+  - stylesheets/danikakes.css # the Danikakes design language, shared with danikakes.dev
+  - stylesheets/extra.css     # styles only this plugin needs
+
+extra:
+  social:
+    - icon: material/home
+      link: https://danikakes.dev/
+      name: More plugins at danikakes.dev
+    - icon: material/storefront
+      link: https://www.fab.com/sellers/Danikakes
+      name: Danikakes on Fab
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/vKyVXppN75
+      name: Discord
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Installation: getting-started/installation.md
+      - Your first steps: getting-started/first-steps.md
+  - Guides:
+      - Languages and Steam: guides/languages.md
+      - Proxy textures, audio and fonts: guides/proxies.md
+  - Reference:
+      - Scripting API: reference/api.md
+      - Troubleshooting: reference/troubleshooting.md
+      - Licence and trademarks: reference/license.md
+  - About:
+      - About Content Cellar: about.md
+      - Changelog: changelog.md

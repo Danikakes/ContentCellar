@@ -1,0 +1,10 @@
+// Cloudflare deploy of the docs: `mkdocs build` writes the static site to build/site, which this serves as-is.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "name": "contentcellar",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./build/site",
+    "not_found_handling": "404-page"
+  }
+}

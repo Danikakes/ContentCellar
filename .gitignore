@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Docs build output and local Python environment
+build/
+.venv/
+__pycache__/

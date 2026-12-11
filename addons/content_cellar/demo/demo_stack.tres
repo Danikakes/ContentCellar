@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CellarStack" format=3 uid="uid://dw3gg2omrevpm"]
+
+[ext_resource type="AudioStream" uid="uid://dd60fymb2q3mg" path="res://addons/content_cellar/demo/assets/449497__861824__hello.mp3" id="2_kn3pn"]
+[ext_resource type="Texture2D" uid="uid://f8omr72t2jm5" path="res://addons/content_cellar/logo.svg" id="2_y0blk"]
+[ext_resource type="Script" uid="uid://cjskgll4o7jwh" path="res://addons/content_cellar/cellar_stack.gd" id="3_mrw8b"]
+[ext_resource type="AudioStream" uid="uid://djxqk6ghbd74x" path="res://addons/content_cellar/demo/assets/423843__leoncillo__hola_fer.wav" id="3_ys0r2"]
+
+[resource]
+script = ExtResource("3_mrw8b")
+languages = Array[String](["en", "es"])
+entries = {
+"farewell": {
+"en": "See you soon!",
+"es": "Hasta luego!"
+},
+"greeting": {
+"en": "Hello there!",
+"es": "Hola!"
+},
+"logo": {
+"en": ExtResource("2_y0blk"),
+"es": ExtResource("2_y0blk")
+},
+"voice_greeting": {
+"en": ExtResource("2_kn3pn"),
+"es": ExtResource("3_ys0r2")
+}
+}
+types = {
+"farewell": "text",
+"greeting": "text",
+"logo": "image",
+"voice_greeting": "audio"
+}

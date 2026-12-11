@@ -1,0 +1,110 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/content_cellar/editor/language_row.gd" id="1"]
+
+[node name="LanguageRow" type="PanelContainer"]
+size_flags_horizontal = 3
+script = ExtResource("1")
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Side" type="VBoxContainer" parent="Row"]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Code" type="Label" parent="Row/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "en"
+
+[node name="FallbackTag" type="Label" parent="Row/Side"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "fallback"
+
+[node name="TextValue" type="TextEdit" parent="Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="Media" type="HBoxContainer" parent="Row"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Thumb" type="TextureRect" parent="Row/Media"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlayBtn" type="Button" parent="Row/Media"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Play"
+focus_mode = 0
+flat = true
+
+[node name="StopBtn" type="Button" parent="Row/Media"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Stop"
+focus_mode = 0
+flat = true
+
+[node name="Info" type="VBoxContainer" parent="Row/Media"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 2
+
+[node name="FileName" type="Label" parent="Row/Media/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Nothing here yet"
+text_overrun_behavior = 3
+
+[node name="Detail" type="Label" parent="Row/Media/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+autowrap_mode = 3
+
+[node name="Sample" type="Label" parent="Row/Media/Info"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "The quick brown fox  Ññ  你好  こんにちは  안녕하세요"
+text_overrun_behavior = 3
+
+[node name="BrowseBtn" type="Button" parent="Row/Media"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+tooltip_text = "Pick a file"
+focus_mode = 0
+flat = true
+
+[node name="ClearBtn" type="Button" parent="Row/Media"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+flat = true

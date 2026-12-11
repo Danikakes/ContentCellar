@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bojsw10cwin8w"]
+
+[ext_resource type="Script" uid="uid://tjuoif2b1628" path="res://addons/content_cellar/demo/demo.gd" id="1"]
+[ext_resource type="Script" uid="uid://sr4hc1b8ksu2" path="res://addons/content_cellar/cellar_texture.gd" id="2"]
+[ext_resource type="Script" uid="uid://oicqscja3fho" path="res://addons/content_cellar/cellar_audio_stream.gd" id="3"]
+
+[sub_resource type="Texture2D" id="Resource_logo"]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("2")
+key = "logo"
+
+[sub_resource type="AudioStream" id="Resource_voice"]
+script = ExtResource("3")
+key = "voice_greeting"
+
+[node name="Demo" type="Control" unique_id=35532530]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Center" type="CenterContainer" parent="." unique_id=705759013]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="VBoxContainer" parent="Center" unique_id=1840033265]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Center/Box" unique_id=1406829133]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Content Cellar"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/Box" unique_id=127774636]
+layout_mode = 2
+text = "Every line, sound and picture, in the language you pick."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Greeting" type="Label" parent="Center/Box" unique_id=86992581]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+
+[node name="Farewell" type="Label" parent="Center/Box" unique_id=1907432582]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+
+[node name="Logo" type="TextureRect" parent="Center/Box" unique_id=670323453]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = SubResource("Resource_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LangRow" type="HBoxContainer" parent="Center/Box" unique_id=1746827755]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="EnBtn" type="Button" parent="Center/Box/LangRow" unique_id=797431522]
+unique_name_in_owner = true
+layout_mode = 2
+text = "English"
+
+[node name="EsBtn" type="Button" parent="Center/Box/LangRow" unique_id=760864901]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Español"
+
+[node name="VoiceBtn" type="Button" parent="Center/Box" unique_id=2000153425]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Play voice line"
+
+[node name="Player" type="AudioStreamPlayer" parent="." unique_id=2061954722]
+unique_name_in_owner = true
+stream = SubResource("Resource_voice")

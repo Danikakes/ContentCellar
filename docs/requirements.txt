@@ -1,0 +1,6 @@
+# Builds the docs (mkdocs.yml at the repo root): pip install -r docs/requirements.txt && mkdocs build
+mkdocs-material==9.8.0
+mkdocs-glightbox==0.5.3
+mkdocs==1.6.1
+pillow==13.0.0     # the changelog share cards (docs/hooks/changelog_share.py)
+resvg-py==0.5.0    # draws the SVG logo onto them
