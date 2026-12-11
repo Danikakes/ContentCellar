@@ -7,7 +7,7 @@ font) and holds one value of that type per language. You fill it in from a Conte
 At startup the game picks a language from Steam, a launch argument or the OS, and `get_content("key")` returns the
 right value from then on. It all ships with your game, with no server.
 
-[Get Content Cellar on itch.io](https://danikakes.itch.io/contentcellar){ .md-button .md-button--primary } [Godot Asset Library](https://godotengine.org/asset-library/asset?filter=Content%20Cellar){ .md-button } [Contribute](https://github.com/Danikakes/ContentCellar){ .md-button } [Gumroad](https://danikakes.gumroad.com/l/contentcellar){ .md-button } [More plugins](https://danikakes.dev/){ .md-button }
+[Get Content Cellar on itch.io](https://danikakes.itch.io/contentcellar){ .md-button .md-button--primary } [Godot Asset Library](https://godotengine.org/asset-library/asset?filter=Content%20Cellar){ .md-button } [Contribute](https://github.com/Danikakes/ContentCellar){ .md-button } [More plugins](https://danikakes.dev/){ .md-button }
 
 Content Cellar is free and open source under the MIT Licence.
 
