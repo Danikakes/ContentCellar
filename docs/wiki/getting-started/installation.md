@@ -6,7 +6,7 @@
 
 ## Install
 
-1. Download Content Cellar from [itch.io](https://danikakes.itch.io/contentcellar) or [Gumroad](https://danikakes.gumroad.com/l/contentcellar).
+1. Download Content Cellar from [itch.io](https://danikakes.itch.io/content-cellar) or the [Godot Asset Store](https://store.godotengine.org/asset/danikakes/content-cellar/).
 2. Copy the `addons/content_cellar/` folder into your project's `addons/` folder.
 3. In Godot, open **Project > Project Settings > Plugins** and enable **Content Cellar**.
 

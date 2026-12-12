@@ -6,5 +6,8 @@
   "assets": {
     "directory": "./build/site",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    { "pattern": "contentcellar.danikakes.dev", "custom_domain": true }
+  ]
 }
