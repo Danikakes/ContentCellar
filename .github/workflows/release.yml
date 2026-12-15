@@ -51,7 +51,7 @@ jobs:
             echo
             echo "### Godot Asset Store submission"
             echo
-            echo "- Repository: https://github.com/Danikakes/ContentCellar"
+            echo "- Repository: https://github.com/DanikakesGames/ContentCellar"
             echo "- Commit: $GITHUB_SHA"
             echo "- Icon: https://raw.githubusercontent.com/Danikakes/ContentCellar/$GITHUB_SHA/store/icon.png"
             echo "- Preview: https://raw.githubusercontent.com/Danikakes/ContentCellar/$GITHUB_SHA/store/preview.png"
